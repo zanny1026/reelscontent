@@ -1,6 +1,6 @@
 # AGENTS.md: handoff for any AI agent working on this repo
 
-Read this first, then `README.md` (folder map) and `project-state.md` (decision log).
+Read this first. The step-by-step skill for making an episode is `skills/roarpal-video/SKILL.md`. Then `README.md` (folder map) and `project-state.md` (decision log).
 Owner: Carlin Hou. The owner writes in Traditional Chinese (Taiwan); reply in Traditional Chinese.
 
 ## What this is
